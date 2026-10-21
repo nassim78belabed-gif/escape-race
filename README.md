@@ -1,4 +1,4 @@
-# Escape Race — robot autonome évitant les obstacles
+# Escape Race : robot autonome évitant les obstacles
 
 Code Arduino d'un robot autonome à deux roues (servomoteurs à rotation continue) qui avance tout seul dans un espace clos en évitant les obstacles, grâce à deux capteurs à ultrasons.
 
